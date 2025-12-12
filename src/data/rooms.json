@@ -1,0 +1,94 @@
+{
+  "rooms": [
+    {
+      "id": "deluxe-king",
+      "name": "Deluxe King Room",
+      "type": "deluxe",
+      "price": 199,
+      "description": "Spacious room with king-size bed, city view, and premium amenities for a comfortable stay.",
+      "image": "/rooms/deluxe-king.jpg",
+      "facilities": ["wifi", "ac", "tv", "minibar", "safe"],
+      "size": "35 sqm",
+      "maxGuests": 2,
+      "available": true
+    },
+    {
+      "id": "executive-suite",
+      "name": "Executive Suite",
+      "type": "suite",
+      "price": 349,
+      "description": "Elegant suite with separate living area, panoramic views, and exclusive lounge access.",
+      "image": "/rooms/executive-suite.jpg",
+      "facilities": ["wifi", "ac", "tv", "minibar", "safe", "breakfast", "lounge"],
+      "size": "55 sqm",
+      "maxGuests": 2,
+      "available": true
+    },
+    {
+      "id": "family-room",
+      "name": "Family Room",
+      "type": "family",
+      "price": 279,
+      "description": "Perfect for families with two queen beds, entertainment system, and spacious bathroom.",
+      "image": "/rooms/family-room.jpg",
+      "facilities": ["wifi", "ac", "tv", "minibar", "safe", "breakfast"],
+      "size": "45 sqm",
+      "maxGuests": 4,
+      "available": true
+    },
+    {
+      "id": "standard-double",
+      "name": "Standard Double Room",
+      "type": "standard",
+      "price": 129,
+      "description": "Comfortable room with double bed, modern amenities, and excellent value.",
+      "image": "/rooms/standard-double.jpg",
+      "facilities": ["wifi", "ac", "tv"],
+      "size": "25 sqm",
+      "maxGuests": 2,
+      "available": true
+    },
+    {
+      "id": "premium-twin",
+      "name": "Premium Twin Room",
+      "type": "deluxe",
+      "price": 189,
+      "description": "Well-appointed room with two single beds, ideal for friends or colleagues traveling together.",
+      "image": "/rooms/premium-twin.jpg",
+      "facilities": ["wifi", "ac", "tv", "minibar", "safe"],
+      "size": "32 sqm",
+      "maxGuests": 2,
+      "available": false
+    },
+    {
+      "id": "presidential-suite",
+      "name": "Presidential Suite",
+      "type": "suite",
+      "price": 599,
+      "description": "Ultimate luxury with private terrace, butler service, and exclusive amenities.",
+      "image": "/rooms/presidential-suite.jpg",
+      "facilities": ["wifi", "ac", "tv", "minibar", "safe", "breakfast", "lounge", "butler", "terrace"],
+      "size": "120 sqm",
+      "maxGuests": 4,
+      "available": true
+    }
+  ],
+  "facilities": {
+    "wifi": { "name": "Free Wi-Fi", "icon": "Wifi" },
+    "ac": { "name": "Air Conditioning", "icon": "Snowflake" },
+    "tv": { "name": "Smart TV", "icon": "Tv" },
+    "minibar": { "name": "Mini Bar", "icon": "Wine" },
+    "safe": { "name": "In-Room Safe", "icon": "Lock" },
+    "breakfast": { "name": "Breakfast Included", "icon": "Coffee" },
+    "lounge": { "name": "Lounge Access", "icon": "Armchair" },
+    "butler": { "name": "Butler Service", "icon": "ConciergeBell" },
+    "terrace": { "name": "Private Terrace", "icon": "Sun" }
+  },
+  "roomTypes": [
+    { "value": "all", "label": "All Rooms" },
+    { "value": "standard", "label": "Standard" },
+    { "value": "deluxe", "label": "Deluxe" },
+    { "value": "suite", "label": "Suite" },
+    { "value": "family", "label": "Family" }
+  ]
+}
